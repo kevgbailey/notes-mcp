@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "obsidian-mcp": {
+      "command": "/Users/kgbai/projects/obsidian-mcp/target/release/obsidian-mcp",
+      "args": []
+    }
+  }
+}
